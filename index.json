@@ -1,0 +1,215 @@
+{
+	"plugins": [
+		{
+			"id": "advanced-tables",
+			"name": "Advanced Tables",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Lines up the columns of tables in the note, calculates formulas under them and swaps rows and columns.",
+			"api": 1,
+			"files": {
+				"main.js": "6e172c12e2d38b21bdd7fca7fd599b5b4ece116be537b83e06f69486e6df55a4",
+				"manifest.json": "f8345d506ebe9c3f0ef660aadeedc204457c9b4c436f60f45daae4a1c19f0222"
+			}
+		},
+		{
+			"id": "callouts",
+			"name": "Callouts and Highlights",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Colors ==highlighted words== and callouts, and writes them around the selection.",
+			"api": 1,
+			"files": {
+				"main.js": "ae9b3686d2ab233e429d02a8c5a369a92b537111f18aa4a196022288718242e6",
+				"manifest.json": "3673d515e7f6b3ef56bdf48c5d9a51511b1fdcdf894b49787a2c5f9a37ae69d0"
+			}
+		},
+		{
+			"id": "emoji-shortcodes",
+			"name": "Emoji Shortcodes",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Turns :joy: into the emoji and lists matches as you type.",
+			"api": 1,
+			"files": {
+				"emoji.txt": "5b13e9eef47b86fb27139dbabc41f6a52f64ad2e06b782b0a3fe775c6baa6ba4",
+				"main.js": "d66fa459ebc5a19fe5ae2eb2a9b0f2b25a3ae4e811adcd980bfa059364690f16",
+				"manifest.json": "bbb7e6221535e1df5ab174045fdfc20d482321028836f8563dd3120bb85b90a2"
+			}
+		},
+		{
+			"id": "focus-mode",
+			"name": "Focus Mode",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Dims everything but the paragraph, sentence or section you are in.",
+			"api": 1,
+			"files": {
+				"main.js": "5a89efec4d455b474474f6cc14c83f417fb339851e259543489625cf37ac1d50",
+				"manifest.json": "26d43812455cf11a8cb3f6d47068f984bd389840ac62936a4557be62a84006d6"
+			}
+		},
+		{
+			"id": "footnotes",
+			"name": "Footnotes",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Writes footnotes, jumps between a footnote and its note, and keeps them in order.",
+			"api": 1,
+			"files": {
+				"main.js": "41ef554b136461c2d43b8ed6fa24e88b19a40a78a5396b0000a2ae39cb39bed6",
+				"manifest.json": "9c528ddc6cec6f3433938c09f268c0ce0cdbae6537fd3d6acdb163bd87ae9157"
+			}
+		},
+		{
+			"id": "latex-suite",
+			"name": "LaTeX Suite",
+			"version": "1.0.0",
+			"author": "artisticat1",
+			"description": "Snippets, automatic fractions and matrix keys for math.",
+			"api": 1,
+			"files": {
+				"LICENSE": "f2cb60614f038ec0db9a04546c05cc72d6c68a2cdb39bce0a853b692a5739291",
+				"macros.txt": "71bf50265a9f37049b4fb04114c4c55e7ff63cac5f8565344485579fa4cdb453",
+				"main.js": "a6b22c27320f9732789fd8abb6b543c770e2ff02f73fb8c4ee340e2843a6e60f",
+				"manifest.json": "7b793419285dfedb25de8341edd3a54f05cb4004bf0e41b142e2a46abff142b3",
+				"snippets.js": "792b115818352c2ff73b1767760ca7966d04c5eaaa23eb97789b0f7302dc1e73",
+				"variables.js": "8a3c70312a330aea66e0e08a9cd4dd2b24b8a25f62680fb3a8e122e6ad27ae8a"
+			}
+		},
+		{
+			"id": "linter",
+			"name": "Linter",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Cleans up a note's spacing, headings, lists and punctuation by rules you choose.",
+			"api": 1,
+			"files": {
+				"main.js": "77427ecf5ac00310419013a762f2377d2b2339c36e275178834fadd288f54bb8",
+				"manifest.json": "cdabeaee338217060e9944df8486d8adae9a08e5a1a60cd167e32946ae83addb"
+			}
+		},
+		{
+			"id": "natural-language-dates",
+			"name": "Natural Language Dates",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Turns words like @tomorrow or @next friday into a date.",
+			"api": 1,
+			"files": {
+				"main.js": "c43c9dce16aa9622be38ca25fb9ad9e5900eec24b425435c3597110634d822bc",
+				"manifest.json": "abada13853aaff2426e080d4ccf609d1f6fdc20d2f3f072495e0081aefe97680"
+			}
+		},
+		{
+			"id": "number-headings",
+			"name": "Number Headings",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Numbers the headings of a note in outline order, such as 1.2.3.",
+			"api": 1,
+			"files": {
+				"main.js": "ee9e64f7fa836c4670905dc2d1ce3e6399eaad99e56ece176a482f8fb99f5f67",
+				"manifest.json": "05b66a549cb11f96c7f535d4f94501f8b7836ad13b5f0b07548636841e8d6d1d"
+			}
+		},
+		{
+			"id": "outliner",
+			"name": "Outliner",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Moves, indents and joins list items together with everything under them.",
+			"api": 1,
+			"files": {
+				"main.js": "dd5f8de63d389be4fe9efbb969e71aa42f64121c6d25842bd2d50f374028d1d5",
+				"manifest.json": "556dc0ed0b96d1ee9c234f4999ff1a89afe556cdcfe377db92c90befdff7cb09"
+			}
+		},
+		{
+			"id": "smart-typography",
+			"name": "Smart Typography",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Turns straight quotes, dashes, dots and arrows into their proper characters as you type.",
+			"api": 1,
+			"files": {
+				"main.js": "9e8eae3cdaba5f5906f283c24c8fcf2066e6ecae07e10b6aaaf22fec400cd732",
+				"manifest.json": "65c1588380dcd148a7a569546eea830b4336a04c71feb963f367370c7b7cf8e5"
+			}
+		},
+		{
+			"id": "table-of-contents",
+			"name": "Table of Contents",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Writes a list of links to a note's headings between two comments, and keeps it up to date.",
+			"api": 1,
+			"files": {
+				"main.js": "8a470253245e19c2cad7df5360c0eda59bb1684f10f5036d97e78684bbb8f9b8",
+				"manifest.json": "95e92fa0d2b267f5efd9724f01668702115e21f52c9cdfa440b2b86fef4c14ad"
+			}
+		},
+		{
+			"id": "templates",
+			"name": "Templates",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Inserts the templates you keep in one file, with dates, the title and places to fill in.",
+			"api": 1,
+			"files": {
+				"main.js": "5e938b3ca19ff8b63c3b417bc89ab4b0365c80d494e88a467bbdc1bfa0a892d5",
+				"manifest.json": "581bb34455848427227ea061529cf555dc17a7aff0923adbf8a0083961e150fb",
+				"templates.md": "d8e911c86d6ff6fe74ff6b403624d26efadb7ac81a80643d3020778cd20b73e2"
+			}
+		},
+		{
+			"id": "text-format",
+			"name": "Text Format",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Commands to change the case of text, sort and join lines, and convert links.",
+			"api": 1,
+			"files": {
+				"main.js": "fe68f8f7a09c488ae3dcc998d6941d93506ef44d278553fb23e6e37d30c8a74e",
+				"manifest.json": "550724a6473377e2b7d46ba11e0522587e243f0716309bfda4f7b7166a27bb2d"
+			}
+		},
+		{
+			"id": "typewriter-scroll",
+			"name": "Typewriter Scroll",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Keeps the line you write at one height of the page.",
+			"api": 1,
+			"files": {
+				"main.js": "d25b0e1197bafed8bf87d80b1c016a924caeb013c0f6dc2e2943aaa4201cf942",
+				"manifest.json": "573d7857e26263303d495fc87488b75bb86c4abd3f63ece19f1722aaadcfb129"
+			}
+		},
+		{
+			"id": "word-completion",
+			"name": "Word Completion",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Offers words from the note and from your own list as you type.",
+			"api": 1,
+			"files": {
+				"main.js": "ed8dbe43d8db74af7e294e4c41b2ed616bb8f1a79a33f977450c1d08a9e981e8",
+				"manifest.json": "59d53b83c4ef7f3ecb1a913498478d10c82845b0e0789ca10c3f2f17e1b93987",
+				"words.txt": "6e7b511fbd27dff8ed09a9870c6acb9b37dfa960c9f2a6ee915d9ee02f76fbf9"
+			}
+		},
+		{
+			"id": "word-count",
+			"name": "Word Count",
+			"version": "1.0.0",
+			"author": "Propo",
+			"description": "Shows words, characters, sentences and reading time at the bottom of the page.",
+			"api": 1,
+			"files": {
+				"main.js": "4bd58c3680edc8fc4259a033075cf83c50bc35f11b4c3ae906af9284089b576a",
+				"manifest.json": "362e549b3b958e22649d544b63f044ff6cfbeaa96eaf934df8116c823f809460"
+			}
+		}
+	]
+}

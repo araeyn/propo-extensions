@@ -1,0 +1,12 @@
+{
+	"id": "callouts",
+	"name": "Callouts and Highlights",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Colors ==highlighted words== and callouts, and writes them around the selection.",
+	"files": [],
+	"settings": [
+		{ "key": "highlights", "title": "Color ==highlighted words==", "default": true },
+		{ "key": "callouts", "title": "Color callouts", "default": true }
+	]
+}

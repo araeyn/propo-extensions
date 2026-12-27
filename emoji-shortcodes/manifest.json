@@ -1,0 +1,12 @@
+{
+	"id": "emoji-shortcodes",
+	"name": "Emoji Shortcodes",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Turns :joy: into the emoji and lists matches as you type.",
+	"files": [{ "name": "emoji.txt", "title": "List of Emoji" }],
+	"settings": [
+		{ "key": "replace", "title": "Replace a shortcode when the last colon is typed", "default": true },
+		{ "key": "list", "title": "List matches while typing", "default": true }
+	]
+}

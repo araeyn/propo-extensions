@@ -1,0 +1,22 @@
+{
+	"id": "latex-suite",
+	"name": "LaTeX Suite",
+	"version": "1.0.0",
+	"author": "artisticat1",
+	"description": "Snippets, automatic fractions and matrix keys for math.",
+	"files": [
+		{ "name": "snippets.js", "title": "Snippets" },
+		{ "name": "variables.js", "title": "Snippet Variables" }
+	],
+	"settings": [
+		{ "key": "snippets", "title": "Snippets", "default": true },
+		{ "key": "fractions", "title": "Turn / into a fraction", "default": true },
+		{ "key": "matrices", "title": "Matrix keys", "default": true },
+		{ "key": "tabout", "title": "Tab leaves brackets and formulas", "default": true },
+		{ "key": "enlarge", "title": "Enlarge brackets around sums and fractions", "default": true },
+		{ "key": "dollars", "title": "Delete both dollars of an empty formula", "default": true },
+		{ "key": "trim", "title": "Trim spaces after snippets in inline math", "default": true },
+		{ "key": "brackets", "title": "Color matching brackets", "default": true },
+		{ "key": "preview", "title": "Preview inline math while typing", "default": true }
+	]
+}

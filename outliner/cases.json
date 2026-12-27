@@ -1,0 +1,867 @@
+[
+{
+"note": "- a\n- b|",
+"keys": [
+"Tab"
+],
+"want": "- a\n\t- b|"
+},
+{
+"note": "- a|\n- b",
+"keys": [
+"Tab"
+],
+"want": "- a|\n- b"
+},
+{
+"note": "- a\n- b|\n\t- c\n- d",
+"keys": [
+"Tab"
+],
+"want": "- a\n\t- b|\n\t\t- c\n- d"
+},
+{
+"note": "- a\n  - b\n  - c|",
+"keys": [
+"Tab"
+],
+"want": "- a\n  - b\n    - c|"
+},
+{
+"note": "1. a\n2. b|\n3. c",
+"keys": [
+"Tab"
+],
+"want": "1. a\n\t1. b|\n2. c"
+},
+{
+"note": "1. a\n\t1. x\n2. b|\n3. c",
+"keys": [
+"Tab"
+],
+"want": "1. a\n\t1. x\n\t2. b|\n2. c"
+},
+{
+"note": "abc|",
+"keys": [
+"Tab"
+],
+"want": "abc\t|"
+},
+{
+"note": "```\n- a\n- b|\n```",
+"keys": [
+"Tab"
+],
+"want": "```\n- a\n- b\t|\n```"
+},
+{
+"note": "- a\n- $x|$",
+"keys": [
+"Tab"
+],
+"want": "- a\n- $x\t|$"
+},
+{
+"note": "- a\n- b|",
+"keys": [
+"Tab"
+],
+"want": "- a\n- b\t|",
+"settings": {
+"tab": false
+}
+},
+{
+"note": "|- a\n- b",
+"keys": [
+"Tab"
+],
+"want": "|- a\n- b"
+},
+{
+"note": "- a\n- 😀|",
+"keys": [
+"Tab"
+],
+"want": "- a\n\t- 😀|"
+},
+{
+"note": "> - a\n> - b|",
+"keys": [
+"Tab"
+],
+"want": "> - a\n> \t- b|"
+},
+{
+"note": "",
+"keys": [
+"Tab"
+],
+"want": "\t|"
+},
+{
+"note": "---\ntags:\n  - a\n  - b|\n---\n",
+"keys": [
+"Tab"
+],
+"want": "---\ntags:\n  - a\n  - b\t|\n---\n"
+},
+{
+"note": "- a\n- b|\n\n- c",
+"keys": [
+"Tab"
+],
+"want": "- a\n\t- b|\n\n- c"
+},
+{
+"note": "- a\n- b\n- c\n- d",
+"from": 6,
+"to": 11,
+"keys": [
+"Tab"
+],
+"want": "- a\n\t- [b\n\t- c]\n- d"
+},
+{
+"note": "- a\n\t- b\n- c",
+"from": 9,
+"to": 9,
+"keys": [
+"Tab"
+],
+"want": "- a\n\t- b\n\t|- c"
+},
+{
+"note": "- a|",
+"keys": [
+"S-Tab"
+],
+"want": "- a|"
+},
+{
+"note": "- a\n  - b|\n    - c",
+"keys": [
+"S-Tab"
+],
+"want": "- a\n- b|\n  - c"
+},
+{
+"note": "- a\n\t- b|\n\t\t- c\n\t- d",
+"keys": [
+"S-Tab"
+],
+"want": "- a\n- b|\n\t- c\n\t- d"
+},
+{
+"note": "1. a\n\t1. b\n\t2. c|\n2. d",
+"keys": [
+"S-Tab"
+],
+"want": "1. a\n\t1. b\n2. c|\n3. d"
+},
+{
+"note": "- a\n\t- |",
+"keys": [
+"Enter"
+],
+"want": "- a\n- |"
+},
+{
+"note": "- a\n- |",
+"keys": [
+"Enter"
+],
+"want": "- a\n|"
+},
+{
+"note": "- [ ] a\n- [ ] |",
+"keys": [
+"Enter"
+],
+"want": "- [ ] a\n|"
+},
+{
+"note": "- a|\n\t- b",
+"keys": [
+"Enter"
+],
+"want": "- a\n\t- |\n\t- b"
+},
+{
+"note": "- ab|cd\n\t- x",
+"keys": [
+"Enter"
+],
+"want": "- ab\n\t- |cd\n\t- x"
+},
+{
+"note": "1. a|\n   1. b\n   2. c",
+"keys": [
+"Enter"
+],
+"want": "1. a\n   1. |\n   2. b\n   3. c"
+},
+{
+"note": "1. a|\n2. b",
+"keys": [
+"Enter"
+],
+"want": "1. a\n2. |\n3. b"
+},
+{
+"note": "1. ab|cd\n2. e",
+"keys": [
+"Enter"
+],
+"want": "1. ab\n2. |cd\n3. e"
+},
+{
+"note": "1. a|",
+"keys": [
+"Enter"
+],
+"want": "1. a\n2. |"
+},
+{
+"note": "- a|",
+"keys": [
+"Enter"
+],
+"want": "- a\n|"
+},
+{
+"note": "> - a|\n> \t- b",
+"keys": [
+"Enter"
+],
+"want": "> - a\n> \t- |\n> \t- b"
+},
+{
+"note": "```\n1. a|\n```",
+"keys": [
+"Enter"
+],
+"want": "```\n1. a\n|\n```"
+},
+{
+"note": "1. a\n\t1. b\n\t2. |\n2. c",
+"keys": [
+"Enter"
+],
+"want": "1. a\n\t1. b\n2. |\n3. c"
+},
+{
+"note": "- a|\n\t- b",
+"keys": [
+"Enter"
+],
+"want": "- a\n|\n\t- b",
+"settings": {
+"enter": false
+}
+},
+{
+"note": "- |\n\t- b",
+"keys": [
+"Enter"
+],
+"want": "- \n\t- |\n\t- b"
+},
+{
+"note": "- 😀|\n\t- b",
+"keys": [
+"Enter"
+],
+"want": "- 😀\n\t- |\n\t- b"
+},
+{
+"note": "- cost $5|\n\t- b",
+"keys": [
+"Enter"
+],
+"want": "- cost $5\n\t- |\n\t- b"
+},
+{
+"note": "- [ ] a|\n\t- [ ] b",
+"keys": [
+"Enter"
+],
+"want": "- [ ] a\n\t- [ ] |\n\t- [ ] b"
+},
+{
+"note": "- [x] a|\n\t- b",
+"keys": [
+"Enter"
+],
+"want": "- [x] a\n\t- |\n\t- b"
+},
+{
+"note": "- a\n\t- b\n\t\t- |",
+"keys": [
+"Enter"
+],
+"want": "- a\n\t- b\n\t- |"
+},
+{
+"note": "- a\n\t- b|",
+"keys": [
+"Enter"
+],
+"want": "- a\n\t- b\n|"
+},
+{
+"note": "---\ntags:\n  - a|\n---\n",
+"keys": [
+"Enter"
+],
+"want": "---\ntags:\n  - a\n|\n---\n"
+},
+{
+"note": "1. a|\n   1. b\n2. c",
+"keys": [
+"Enter"
+],
+"want": "1. a\n   1. |\n   2. b\n2. c"
+},
+{
+"note": "|",
+"keys": [
+"Enter"
+],
+"want": "\n|"
+},
+{
+"note": "- ab|cd",
+"keys": [
+"S-Enter"
+],
+"want": "- ab\n  |cd"
+},
+{
+"note": "\t- ab|",
+"keys": [
+"S-Enter"
+],
+"want": "\t- ab\n\t  |"
+},
+{
+"note": "1. ab|",
+"keys": [
+"S-Enter"
+],
+"want": "1. ab\n   |"
+},
+{
+"note": "- [ ] ab|",
+"keys": [
+"S-Enter"
+],
+"want": "- [ ] ab\n      |"
+},
+{
+"note": "> - a|",
+"keys": [
+"S-Enter"
+],
+"want": "> - a\n>   |"
+},
+{
+"note": "```\n- a|\n```",
+"keys": [
+"S-Enter"
+],
+"want": "```\n- a\n|\n```"
+},
+{
+"note": "abc|",
+"keys": [
+"S-Enter"
+],
+"want": "abc\n|"
+},
+{
+"note": "- a|",
+"keys": [
+"S-Enter"
+],
+"want": "- a\n|",
+"settings": {
+"enter": false
+}
+},
+{
+"note": "-| a",
+"keys": [
+"S-Enter"
+],
+"want": "-\n| a"
+},
+{
+"note": "- 😀|",
+"keys": [
+"S-Enter"
+],
+"want": "- 😀\n  |"
+},
+{
+"note": "- a\n- |b",
+"keys": [
+"Backspace"
+],
+"want": "- a|b"
+},
+{
+"note": "- a\n- |b\n\t- c",
+"keys": [
+"Backspace"
+],
+"want": "- a|b\n\t- c"
+},
+{
+"note": "- a\n\t- b\n- |c\n\t- d",
+"keys": [
+"Backspace"
+],
+"want": "- a\n\t- b|c\n\t\t- d"
+},
+{
+"note": "- |a",
+"keys": [
+"Backspace"
+],
+"want": "-|a"
+},
+{
+"note": "x\n\n- |a",
+"keys": [
+"Backspace"
+],
+"want": "x\n\n-|a"
+},
+{
+"note": "- a|b",
+"keys": [
+"Backspace"
+],
+"want": "- |b"
+},
+{
+"note": "1. a\n2. |b\n3. c",
+"keys": [
+"Backspace"
+],
+"want": "1. a|b\n2. c"
+},
+{
+"note": "- a\n- |",
+"keys": [
+"Backspace"
+],
+"want": "- a|"
+},
+{
+"note": "- [ ] a\n- [ ] |b",
+"keys": [
+"Backspace"
+],
+"want": "- [ ] a|b"
+},
+{
+"note": "- a\n\n- |b",
+"keys": [
+"Backspace"
+],
+"want": "- a\n\n-|b"
+},
+{
+"note": "- a\n  more\n- |b",
+"keys": [
+"Backspace"
+],
+"want": "- a\n  more|b"
+},
+{
+"note": "```\n- a\n- |b\n```",
+"keys": [
+"Backspace"
+],
+"want": "```\n- a\n-|b\n```"
+},
+{
+"note": "- a\n- |b",
+"keys": [
+"Backspace"
+],
+"want": "- a\n-|b",
+"settings": {
+"backspace": false
+}
+},
+{
+"note": "- 😀\n- |b",
+"keys": [
+"Backspace"
+],
+"want": "- 😀|b"
+},
+{
+"note": "- a\n\t- b\n\t\t- c\n- |d\n\t- e",
+"keys": [
+"Backspace"
+],
+"want": "- a\n\t- b\n\t\t- c|d\n\t\t\t- e"
+},
+{
+"note": "> - a\n> - |b",
+"keys": [
+"Backspace"
+],
+"want": "> - a|b"
+},
+{
+"note": "",
+"keys": [
+"Backspace"
+],
+"want": "|"
+},
+{
+"note": "---\ntags:\n  - a\n  - |b\n---\n",
+"keys": [
+"Backspace"
+],
+"want": "---\ntags:\n  - a\n  -|b\n---\n"
+},
+{
+"note": "- a\n- |b",
+"keys": [
+"Backspace"
+],
+"want": "- a|b",
+"settings": {
+"tab": false,
+"enter": false,
+"renumber": false
+}
+},
+{
+"note": "- a\n- b|\n\t- c\n- d",
+"run": "move-up",
+"want": "- b|\n\t- c\n- a\n- d"
+},
+{
+"note": "- a|\n- b\n\t- c\n- d",
+"run": "move-down",
+"want": "- b\n\t- c\n- a|\n- d"
+},
+{
+"note": "- a\n\t- b\n\t- c|",
+"run": "move-up",
+"want": "- a\n\t- c|\n\t- b"
+},
+{
+"note": "- p\n\t- c|\n\t- d",
+"run": "move-up",
+"want": "- c|\n- p\n\t- d"
+},
+{
+"note": "- p\n\t- c\n\t- d|\n- q",
+"run": "move-down",
+"want": "- p\n\t- c\n- d|\n- q"
+},
+{
+"note": "- a|\n- b",
+"run": "move-up",
+"want": "- a|\n- b"
+},
+{
+"note": "- a\n- b|",
+"run": "move-down",
+"want": "- a\n- b|"
+},
+{
+"note": "1. a\n2. b|",
+"run": "move-up",
+"want": "1. b|\n2. a"
+},
+{
+"note": "1. a|\n2. b\n3. c",
+"run": "move-down",
+"want": "1. b\n2. a|\n3. c"
+},
+{
+"note": "- a\n\n- b|",
+"run": "move-up",
+"want": "- b|\n\n- a"
+},
+{
+"note": "abc|",
+"run": "move-up",
+"want": "abc|"
+},
+{
+"note": "```\n- a\n- b|\n```",
+"run": "move-up",
+"want": "```\n- a\n- b|\n```"
+},
+{
+"note": "- a\n- b\n  more|",
+"run": "move-up",
+"want": "- b\n  more|\n- a"
+},
+{
+"note": "> - a\n> - b|",
+"run": "move-up",
+"want": "> - b|\n> - a"
+},
+{
+"note": "1. a\n2. b|",
+"run": "move-up",
+"want": "2. b|\n1. a",
+"settings": {
+"renumber": false
+}
+},
+{
+"note": "- a\n- b|\n- c",
+"run": "move-down",
+"want": "- a\n- c\n- b|"
+},
+{
+"note": "|- a\n- b",
+"run": "move-down",
+"want": "- b\n|- a"
+},
+{
+"note": "- a\n- b|",
+"run": "move-up",
+"want": "- b|\n- a"
+},
+{
+"note": "- 😀\n- b|",
+"run": "move-up",
+"want": "- b|\n- 😀"
+},
+{
+"note": "x\n\n- a\n- b|\n\ny",
+"run": "move-up",
+"want": "x\n\n- b|\n- a\n\ny"
+},
+{
+"note": "- a\n\t- b|\n- c",
+"run": "move-down",
+"want": "- a\n- b|\n- c"
+},
+{
+"note": "- a\n\t```\n\tcode\n\t```\n- b|",
+"run": "move-up",
+"want": "- b|\n- a\n\t```\n\tcode\n\t```"
+},
+{
+"note": "- a|\n\t```\n\t- x\n\t```\n- b",
+"run": "move-down",
+"want": "- b\n- a|\n\t```\n\t- x\n\t```"
+},
+{
+"note": "1. a\n\t1. x\n\t2. y|\n2. b",
+"run": "move-down",
+"want": "1. a\n\t1. x\n2. y|\n3. b"
+},
+{
+"note": "---\ntags:\n  - a\n  - b|\n---\n",
+"run": "move-up",
+"want": "---\ntags:\n  - a\n  - b|\n---\n"
+},
+{
+"note": "- a\n- bcd\n- e",
+"from": 6,
+"to": 8,
+"run": "move-up",
+"want": "- [bc]d\n- a\n- e"
+},
+{
+"note": "x\n\n- a\n\t- b\n- c\n\ny",
+"from": 5,
+"to": 5,
+"run": "select-all",
+"want": "x\n\n- [a\n\t- b]\n- c\n\ny"
+},
+{
+"note": "x\n\n- a\n\t- b\n- c\n\ny",
+"from": 5,
+"to": 11,
+"run": "select-all",
+"want": "x\n\n[- a\n\t- b\n- c]\n\ny"
+},
+{
+"note": "x\n\n- a\n\t- b\n- c\n\ny",
+"from": 3,
+"to": 15,
+"run": "select-all",
+"want": "[x\n\n- a\n\t- b\n- c\n\ny]"
+},
+{
+"note": "x\n\n- a\n\t- b\n- c\n\ny",
+"from": 0,
+"to": 18,
+"run": "select-all",
+"want": "[x\n\n- a\n\t- b\n- c\n\ny]"
+},
+{
+"note": "abc|",
+"run": "select-all",
+"want": "[abc]"
+},
+{
+"note": "",
+"run": "select-all",
+"want": "|"
+},
+{
+"note": "```\n- a|\n```",
+"run": "select-all",
+"want": "[```\n- a\n```]"
+},
+{
+"note": "- a|\n- b",
+"run": "select-all",
+"want": "- [a]\n- b"
+},
+{
+"note": "- a|\n- b",
+"run": "select-all",
+"want": "[- a\n- b]",
+"settings": {
+"selectall": false
+}
+},
+{
+"note": "---\ntags:\n  - a|\n---\n",
+"run": "select-all",
+"want": "[---\ntags:\n  - a\n---\n]"
+},
+{
+"note": "- 😀|\n\t- b",
+"run": "select-all",
+"want": "- [😀\n\t- b]"
+},
+{
+"note": "> - a|\n> - b",
+"run": "select-all",
+"want": "> - [a]\n> - b"
+},
+{
+"note": "1. a\n2. b|\n3. c",
+"run": "select-all",
+"want": "1. a\n2. [b]\n3. c"
+},
+{
+"note": "- a\n\t- b\n- c",
+"from": 2,
+"to": 8,
+"run": "select-all",
+"want": "[- a\n\t- b\n- c]"
+},
+{
+"note": "1. a\n2. b\n3. c|\n4. d",
+"keys": [
+"Tab"
+],
+"want": "1. a\n2. b\n\t1. c|\n3. d"
+},
+{
+"note": "- a\n- b|",
+"keys": [
+"Tab",
+"S-Tab"
+],
+"want": "- a\n- b|"
+},
+{
+"note": "- a\n- b|\n- c",
+"keys": [
+"Tab",
+"Tab"
+],
+"want": "- a\n\t- b|\n- c"
+},
+{
+"note": "- a\n- b|",
+"keys": [
+"Tab",
+"Enter"
+],
+"want": "- a\n\t- b\n|"
+},
+{
+"note": "1. a\n2. b|",
+"keys": [
+"Enter",
+"Enter"
+],
+"want": "1. a\n2. b\n|"
+},
+{
+"note": "- - -|",
+"keys": [
+"Tab"
+],
+"want": "- - -\t|"
+},
+{
+"note": "* * *\n* a|",
+"keys": [
+"Tab"
+],
+"want": "* * *\n* a|"
+},
+{
+"note": "- a\n\n- b|",
+"keys": [
+"Tab"
+],
+"want": "- a\n\n\t- b|"
+},
+{
+"note": "1. a\n2. b|\n3. c",
+"keys": [
+"Enter"
+],
+"want": "1. a\n2. b\n3. |\n4. c"
+},
+{
+"note": "- a\n\t- b\n\t\t- c|",
+"keys": [
+"S-Tab"
+],
+"want": "- a\n\t- b\n\t- c|"
+},
+{
+"note": "- a\n- b\n  more|",
+"keys": [
+"Tab"
+],
+"want": "- a\n- b\n  more\t|"
+},
+{
+"note": "- a\n  - b|\n- c",
+"run": "move-down",
+"want": "- a\n- b|\n- c"
+},
+{
+"note": "* a\n* b|",
+"run": "move-up",
+"want": "* b|\n* a"
+},
+{
+"note": "+ a\n+ b|",
+"run": "move-up",
+"want": "+ b|\n+ a"
+},
+{
+"note": "1) a\n2) b|",
+"run": "move-up",
+"want": "1) b|\n2) a"
+}
+]

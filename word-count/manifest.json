@@ -1,0 +1,15 @@
+{
+	"id": "word-count",
+	"name": "Word Count",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Shows words, characters, sentences and reading time at the bottom of the page.",
+	"files": [],
+	"settings": [
+		{ "key": "words", "title": "Show words", "default": true },
+		{ "key": "characters", "title": "Show characters", "default": true },
+		{ "key": "sentences", "title": "Show sentences", "default": false },
+		{ "key": "time", "title": "Show reading time", "default": true },
+		{ "key": "goal", "title": "Goal in words (0 for none)", "default": "0" }
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"id": "natural-language-dates",
+	"name": "Natural Language Dates",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Turns words like @tomorrow or @next friday into a date.",
+	"files": [],
+	"settings": [
+		{ "key": "format", "title": "Date format", "default": "YYYY-MM-DD" },
+		{ "key": "timeFormat", "title": "Time format", "default": "HH:mm" },
+		{ "key": "link", "title": "Write dates as links", "default": true },
+		{ "key": "trigger", "title": "Letter that starts a date", "default": "@" }
+	]
+}

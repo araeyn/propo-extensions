@@ -1,0 +1,12 @@
+{
+	"id": "text-format",
+	"name": "Text Format",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Commands to change the case of text, sort and join lines, and convert links.",
+	"files": [],
+	"settings": [
+		{ "key": "minor", "title": "Words kept small in title case", "default": "a an and as at but by for from in nor of on or the to up via vs with" },
+		{ "key": "bullet", "title": "Bullet for lines to bullets", "default": "-", "options": ["-", "*", "+"] }
+	]
+}

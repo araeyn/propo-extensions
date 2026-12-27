@@ -1,0 +1,12 @@
+{
+	"id": "focus-mode",
+	"name": "Focus Mode",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Dims everything but the paragraph, sentence or section you are in.",
+	"files": [],
+	"settings": [
+		{ "key": "unit", "title": "Keep lit", "default": "paragraph", "options": ["paragraph", "sentence", "section"] },
+		{ "key": "start", "title": "Dim as soon as the plugin is on", "default": true }
+	]
+}

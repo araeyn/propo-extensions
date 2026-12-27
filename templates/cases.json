@@ -1,0 +1,901 @@
+[
+{
+"note": "|",
+"run": "template-t",
+"want": "Hi A Note!|",
+"files": {
+"templates.md": "# T\nHi {{title}}!\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "A Note|A Note|",
+"files": {
+"templates.md": "# T\n{{ title }}|{{TITLE}}\n"
+}
+},
+{
+"note": "a b c",
+"from": 2,
+"to": 3,
+"run": "template-t",
+"files": {
+"templates.md": "# T\n<{{selection}}>\n"
+},
+"want": "a <b>| c"
+},
+{
+"note": "a b c",
+"from": 2,
+"to": 3,
+"run": "template-t",
+"files": {
+"templates.md": "# T\nnew\n"
+},
+"want": "a new| c"
+},
+{
+"note": "abc",
+"from": 0,
+"to": 3,
+"run": "template-t",
+"files": {
+"templates.md": "# T\nabc\n"
+},
+"want": "abc|"
+},
+{
+"note": "abc",
+"from": 0,
+"to": 3,
+"run": "template-t",
+"files": {
+"templates.md": "# T\nabcd\n"
+},
+"want": "abcd|"
+},
+{
+"note": "xabc",
+"from": 1,
+"to": 4,
+"run": "template-t",
+"files": {
+"templates.md": "# T\na-c\n"
+},
+"want": "xa-c|"
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "ok t|",
+"files": {
+"templates.md": "# T\n{{date:[ok]}} {{time:[t]}}\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "d|",
+"files": {
+"templates.md": "# T\n{{date}}\n"
+},
+"settings": {
+"dateFormat": "[d]"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "t|",
+"files": {
+"templates.md": "# T\n{{time}}\n"
+},
+"settings": {
+"timeFormat": "[t]"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "ok|ok|ok|a|b|",
+"files": {
+"templates.md": "# T\n{{date+7:[ok]}}|{{date-1:[ok]}}|{{date+2w:[ok]}}|{{date+1m:[a]}}|{{date-1y:[b]}}\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "YYYY x y|",
+"files": {
+"templates.md": "# T\n{{date:[YYYY]}} {{date:[x] [y]}}\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "a:b|",
+"files": {
+"templates.md": "# T\n{{date:[a:b]}}\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "{{nothing}} {{ }} {{}} {{a b}}|",
+"files": {
+"templates.md": "# T\n{{nothing}} {{ }} {{}} {{a b}}\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "|start",
+"files": {
+"templates.md": "# T\n{{cursor}}start\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "a|bc",
+"files": {
+"templates.md": "# T\na{{cursor}}b{{cursor}}c\n"
+}
+},
+{
+"note": "x ",
+"run": "template-t",
+"want": "x one |",
+"files": {
+"templates.md": "# T\none {{cursor}}\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "price $5 and $x$ and `code` A Note|",
+"files": {
+"templates.md": "# T\nprice $5 and $x$ and `code` {{title}}\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "$&$1$$|",
+"files": {
+"templates.md": "# T\n$&$1$$\n"
+}
+},
+{
+"note": "😀|",
+"run": "template-t",
+"want": "😀😀 A Note 😀|",
+"files": {
+"templates.md": "# T\n😀 {{title}} 😀\n"
+}
+},
+{
+"note": "- |",
+"run": "template-t",
+"want": "- line1\nline2|",
+"files": {
+"templates.md": "# T\nline1\nline2\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "a\n\n\nb|",
+"files": {
+"templates.md": "# T\na\n\n\nb\n"
+}
+},
+{
+"note": "",
+"run": "template-t",
+"want": "x|",
+"files": {
+"templates.md": "# T\nx\n"
+}
+},
+{
+"note": "a|b",
+"run": "template-t",
+"want": "ax|b",
+"files": {
+"templates.md": "# T\nx\n"
+}
+},
+{
+"note": "|a",
+"run": "template-t",
+"want": "x|a",
+"files": {
+"templates.md": "# T\nx\n"
+}
+},
+{
+"note": "a|",
+"run": "template-t",
+"want": "ax|",
+"files": {
+"templates.md": "# T\nx\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "A Note|A Note.md|md|Folder/A Note.md|Folder/A Note.md|Folder|Folder|",
+"files": {
+"templates.md": "# T\n<% tp.file.title %>|<% tp.file.name %>|<% tp.file.extension %>|<% tp.file.path() %>|<% tp.file.path(true) %>|<% tp.file.folder() %>|<% tp.file.folder(true) %>\n"
+}
+},
+{
+"note": "a b c",
+"from": 2,
+"to": 3,
+"run": "template-t",
+"files": {
+"templates.md": "# T\n<% tp.file.selection() %>!\n"
+},
+"want": "a b!| c"
+},
+{
+"note": "abc|",
+"run": "template-t",
+"want": "abc3|",
+"files": {
+"templates.md": "# T\n<% tp.file.content.length %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "3|ab|1-2-3|||6|",
+"files": {
+"templates.md": "# T\n<% 1 + 2 %>|<% 'a' + 'b' %>|<% [1,2,3].join('-') %>|<% undefined %>|<% null %>|<% 2 * 3; %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "ok|a|b|",
+"files": {
+"templates.md": "# T\n<% tp.date.now('[ok]') %>|<% tp.date.tomorrow('[a]') %>|<% tp.date.yesterday('[b]') %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2024-02-06|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY-MM-DD\", 7, \"2024-01-30\", \"YYYY-MM-DD\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2024-01-31|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY-MM-DD\", -30, \"2024-03-01\", \"YYYY-MM-DD\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2024-02-29|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY-MM-DD\", \"P1M\", \"2024-01-31\", \"YYYY-MM-DD\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2023-02-28|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY-MM-DD\", \"-P1Y\", \"2024-02-29\", \"YYYY-MM-DD\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2024-01-10|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY-MM-DD\", \"P1W2D\", \"2024-01-01\", \"YYYY-MM-DD\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2024-01-04|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY-MM-DD\", \"3\", \"2024-01-01\", \"YYYY-MM-DD\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "Tuesday 5 March 2024|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"dddd D MMMM YYYY\", 0, \"05/03/2024\", \"DD/MM/YYYY\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2024-03-05|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY-MM-DD\", 0, \"March 5, 2024\", \"MMMM D, YYYY\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "3:04 PM|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"h:mm A\", 0, \"3:04 PM\", \"h:mm A\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2024-01-28|2024-01-29|2024-02-03|2024-02-04|2024-01-27|",
+"files": {
+"templates.md": "# T\n<% tp.date.weekday(\"YYYY-MM-DD\", 0, \"2024-01-30\", \"YYYY-MM-DD\") %>|<% tp.date.weekday(\"YYYY-MM-DD\", 1, \"2024-01-30\", \"YYYY-MM-DD\") %>|<% tp.date.weekday(\"YYYY-MM-DD\", 6, \"2024-01-30\", \"YYYY-MM-DD\") %>|<% tp.date.weekday(\"YYYY-MM-DD\", 7, \"2024-01-30\", \"YYYY-MM-DD\") %>|<% tp.date.weekday(\"YYYY-MM-DD\", -1, \"2024-01-30\", \"YYYY-MM-DD\") %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "x|",
+"files": {
+"templates.md": "# T\n<% tp.date.weekday(\"[x]\", 3) %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "a|",
+"files": {
+"templates.md": "# T\n<% tp.date.now('[a]', 0) %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY\", 0, \"garbage\", \"YYYY\") %>\n"
+},
+"notice": "Template “T” stopped: \"garbage\" is not a date written as YYYY"
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY-MM-DD\", 0, \"2024-13-01\", \"YYYY-MM-DD\") %>\n"
+},
+"notice": "Template “T” stopped: \"2024-13-01\" is not a date"
+},
+{
+"note": "x|",
+"run": "template-t",
+"want": "x|",
+"files": {
+"templates.md": "# T\n<% tp.date.now(\"YYYY\", \"abc\", \"2024\", \"YYYY\") %>\n"
+},
+"notice": "Template “T” stopped: \"abc\" is not a number of days or a length of time such as P1D"
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "|ab",
+"files": {
+"templates.md": "# T\n<% tp.file.cursor(1) %>a<% tp.file.cursor(2) %>b\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "a|b",
+"files": {
+"templates.md": "# T\n<% tp.file.cursor(2) %>a<% tp.file.cursor(1) %>b\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "|a",
+"files": {
+"templates.md": "# T\n<% tp.file.cursor() %>a\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "x|",
+"files": {
+"templates.md": "# T\nx<% tp.file.cursor(1) %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "a|bc",
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "abc|",
+"files": {
+"templates.md": "# T\na<% tp.file.cursor(2) %>b<% tp.file.cursor(2) %>c{{cursor}}\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"Tab"
+],
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c\n"
+},
+"want": "ab|c"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"Tab",
+"Tab"
+],
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c<% tp.file.cursor(3) %>d\n"
+},
+"want": "abc|d"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"Tab",
+"Tab",
+"Tab"
+],
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c<% tp.file.cursor(3) %>d\n"
+},
+"want": "abc\t|d"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"X",
+"Tab",
+"Y",
+"Tab",
+"Z"
+],
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c<% tp.file.cursor(3) %>d\n"
+},
+"want": "aXbYcZ|d"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"1",
+"2",
+"3",
+"4",
+"Tab",
+"5"
+],
+"files": {
+"templates.md": "# T\n<% tp.file.cursor(1) %> and <% tp.file.cursor(2) %>\n"
+},
+"want": "1234 and 5|"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"Backspace",
+"Tab",
+"x"
+],
+"files": {
+"templates.md": "# T\nab{{cursor}}<% tp.file.cursor(2) %>\n"
+},
+"want": "ax|"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"Enter",
+"Tab",
+"x"
+],
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c\n"
+},
+"want": "a\nbx|c"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"Tab"
+],
+"settings": {
+"tab": false
+},
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c\n"
+},
+"want": "a\t|bc"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"Tab"
+],
+"files": {
+"templates.md": "# T\nonly{{cursor}}\n"
+},
+"want": "only\t|"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"Tab"
+],
+"files": {
+"templates.md": "# T\nno places\n"
+},
+"want": "no places\t|"
+},
+{
+"note": "|",
+"keys": [
+"Tab"
+],
+"want": "\t|"
+},
+{
+"note": "a|",
+"keys": [
+"Tab"
+],
+"want": "a\t|"
+},
+{
+"note": "|",
+"run": "template-t",
+"keys": [
+"S-Tab"
+],
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c\n"
+},
+"want": "a\t|bc"
+},
+{
+"note": "😀|",
+"run": "template-t",
+"keys": [
+"x",
+"Tab",
+"y"
+],
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c\n"
+},
+"want": "😀axby|c"
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "abc|",
+"files": {
+"templates.md": "# T\n<%* tR += \"a\"; tR += \"b\"; %>c\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "n=2|",
+"files": {
+"templates.md": "# T\n<%* let n = 2; %>n=<% n %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "[1][2][3]|",
+"files": {
+"templates.md": "# T\n<%* for (let i = 1; i <= 3; i++) { %>[<% i %>]<%* } %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "line 1\nline 2\nline 3\nend|",
+"files": {
+"templates.md": "# T\n<%* for (let i = 1; i <= 3; i++) { -%>\nline <% i %>\n<%* } -%>\nend\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "ab|",
+"files": {
+"templates.md": "# T\na\n<%- \"b\" %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "abc|",
+"files": {
+"templates.md": "# T\na  <%_ \"b\" _%>  c\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "yes|",
+"files": {
+"templates.md": "# T\n<%* if (tp.file.title === \"A Note\") { %>yes<%* } else { %>no<%* } %>\n"
+}
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "2|",
+"files": {
+"templates.md": "# T\n<%* const parts = tp.file.title.split(\" \"); tR += parts.length; %>\n"
+}
+},
+{
+"note": "---\ntitle: Hello\ncount: 3\ntags: [x, y]\ndone: true\nlist:\n  - p\n  - q\na b: \"quoted\"\n---\n|",
+"run": "template-t",
+"want": "---\ntitle: Hello\ncount: 3\ntags: [x, y]\ndone: true\nlist:\n  - p\n  - q\na b: \"quoted\"\n---\nHello/3/x,y/true/p,q/quoted|",
+"files": {
+"templates.md": "# T\n<%* tR += tp.frontmatter.title + \"/\" + tp.frontmatter.count + \"/\" + tp.frontmatter.tags.join(\",\") + \"/\" + tp.frontmatter.done + \"/\" + tp.frontmatter.list.join(\",\") + \"/\" + tp.frontmatter[\"a b\"]; %>\n"
+}
+},
+{
+"note": "plain|",
+"run": "template-t",
+"want": "plain|0|",
+"files": {
+"templates.md": "# T\n<% tp.frontmatter.missing %>|<% Object.keys(tp.frontmatter).length %>\n"
+}
+},
+{
+"note": "---\ntags: [a, b]\n---\ntext #c and #d/e and #1 and `#no` and a#no\n```\n#code\n```\n#a|",
+"run": "template-t",
+"want": "---\ntags: [a, b]\n---\ntext #c and #d/e and #1 and `#no` and a#no\n```\n#code\n```\n#a#a #b #c #d/e|",
+"files": {
+"templates.md": "# T\n<% tp.file.tags.join(\" \") %>\n"
+}
+},
+{
+"note": "no tags here $5 #|",
+"run": "template-t",
+"want": "no tags here $5 #0|",
+"files": {
+"templates.md": "# T\n<% tp.file.tags.length %>\n"
+}
+},
+{
+"note": "---\ntags:\n  - one\n  - two\n---\n|",
+"run": "template-t",
+"want": "---\ntags:\n  - one\n  - two\n---\n#one #two|",
+"files": {
+"templates.md": "# T\n<% tp.file.tags.join(\" \") %>\n"
+}
+},
+{
+"note": "keep|",
+"run": "template-t",
+"want": "keep|",
+"files": {
+"templates.md": "# T\nbefore<%* throw new Error(\"boom\"); %>after\n"
+},
+"notice": "Template “T” stopped: boom"
+},
+{
+"note": "keep|",
+"run": "template-t",
+"want": "keep|",
+"files": {
+"templates.md": "# T\n<% nothere.x %>\n"
+},
+"notice": "Template “T” stopped: nothere is not defined"
+},
+{
+"note": "|",
+"run": "template-t",
+"want": "undefined|undefined|undefined|undefined|object|",
+"files": {
+"templates.md": "# T\n<% typeof propo %>|<% typeof globalThis %>|<% typeof self %>|<% typeof window %>|<% typeof tp %>\n"
+}
+},
+{
+"note": "keep|",
+"run": "template-t",
+"want": "keep|",
+"files": {
+"templates.md": "# T\n<%* 1 +* %>x\n"
+},
+"notice": "Template “T” stopped: Unexpected token '*'"
+},
+{
+"note": "keep|",
+"run": "template-t",
+"want": "keep|",
+"files": {
+"templates.md": "# T\n<%* tR += undefinedFunction(); %>\n"
+},
+"notice": "Template “T” stopped: undefinedFunction is not defined"
+},
+{
+"note": "keep|",
+"run": "template-b",
+"files": {
+"templates.md": "# A\nfine\n# B\n<% nope() %>\n"
+},
+"want": "keep|",
+"notice": "Template “B” stopped: nope is not defined"
+},
+{
+"note": "keep|",
+"run": "template-a",
+"files": {
+"templates.md": "# A\nfine\n# B\n<% nope() %>\n"
+},
+"want": "keepfine|"
+},
+{
+"note": "|",
+"run": "template-b",
+"files": {
+"templates.md": "intro text\n\n# A\nfirst\n\n# B\nsecond\n\n\n\n## sub\nstill b\n"
+},
+"want": "second\n\n\n\n## sub\nstill b|"
+},
+{
+"note": "|",
+"run": "template-a",
+"files": {
+"templates.md": "# A\n```\n# not a template\n```\nend\n# B\nb"
+},
+"want": "```\n# not a template\n```\nend|"
+},
+{
+"note": "|",
+"run": "template-b",
+"files": {
+"templates.md": "# A\n# B\nb"
+},
+"want": "b|"
+},
+{
+"note": "x|",
+"run": "template-a",
+"files": {
+"templates.md": "# A\n"
+},
+"want": "x|"
+},
+{
+"note": "|",
+"run": "template-a-2",
+"files": {
+"templates.md": "# A\none\n# A\ntwo"
+},
+"want": "two|"
+},
+{
+"note": "|",
+"run": "template-a",
+"files": {
+"templates.md": "# A\none\n# A\ntwo"
+},
+"want": "one|"
+},
+{
+"note": "|",
+"run": "template-meeting-notes",
+"files": {
+"templates.md": "# Meeting Notes!\nm"
+},
+"want": "m|"
+},
+{
+"note": "|",
+"run": "template-1",
+"files": {
+"templates.md": "# ???\nq"
+},
+"want": "q|"
+},
+{
+"note": "|",
+"run": "template-t",
+"files": {
+"templates.md": "# T ##\nclosing hashes"
+},
+"want": "closing hashes|"
+},
+{
+"note": "|",
+"run": "template-t",
+"files": {
+"templates.md": "#T\nnot a heading\n# T\nok"
+},
+"want": "ok|"
+},
+{
+"note": "|",
+"run": "template-t",
+"files": {
+"templates.md": "## T\nlevel two\n# T\nok"
+},
+"want": "ok|"
+},
+{
+"note": "|",
+"run": "template-t",
+"files": {
+"templates.md": "# T\nwith ---\ntitle: x\n---\nproperties"
+},
+"want": "with ---\ntitle: x\n---\nproperties|"
+},
+{
+"note": "§|",
+"fill": "text with #tag and $5 and `code` {{x}}\n\n",
+"times": 2500,
+"run": "template-t",
+"files": {
+"templates.md": "# T\n<% tp.file.tags.length %>:{{title}}\n"
+},
+"want": "§1:A Note|"
+},
+{
+"note": "§|",
+"fill": "word word word\n",
+"times": 8000,
+"run": "template-t",
+"files": {
+"templates.md": "# T\n<%* for (let i = 0; i < 100; i++) { %>x<%* } %>{{cursor}}end\n"
+},
+"want": "§xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx|end"
+},
+{
+"note": "§|",
+"fill": "line\n",
+"times": 20000,
+"run": "template-t",
+"files": {
+"templates.md": "# T\na{{cursor}}b<% tp.file.cursor(2) %>c\n"
+},
+"keys": [
+"Tab",
+"Y"
+],
+"want": "§abY|c"
+}
+]

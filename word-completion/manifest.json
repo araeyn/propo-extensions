@@ -1,0 +1,12 @@
+{
+	"id": "word-completion",
+	"name": "Word Completion",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Offers words from the note and from your own list as you type.",
+	"files": [{ "name": "words.txt", "title": "Your Words" }],
+	"settings": [
+		{ "key": "minimum", "title": "Start after this many letters", "default": "3", "options": ["1", "2", "3", "4", "5"] },
+		{ "key": "shown", "title": "Words to show", "default": "6", "options": ["3", "4", "5", "6", "8", "10", "15"] }
+	]
+}

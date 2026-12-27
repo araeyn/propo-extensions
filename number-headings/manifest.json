@@ -1,0 +1,14 @@
+{
+	"id": "number-headings",
+	"name": "Number Headings",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Numbers the headings of a note in outline order, such as 1.2.3.",
+	"files": [],
+	"settings": [
+		{ "key": "start", "title": "Number from level", "default": "1", "options": ["1", "2", "3", "4", "5", "6"] },
+		{ "key": "separator", "title": "Separator between numbers", "default": "." },
+		{ "key": "style", "title": "Style of the first level", "default": "1, 2, 3", "options": ["1, 2, 3", "I, II, III", "A, B, C"] },
+		{ "key": "auto", "title": "Keep numbers up to date as you write", "default": false }
+	]
+}

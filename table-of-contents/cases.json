@@ -1,0 +1,222 @@
+[
+{
+"note": "x\n|\n# A\n## B",
+"run": "insert",
+"want": "x\n<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n<!-- /toc -->|\n# A\n## B"
+},
+{
+"note": "# A\n## B\n|",
+"run": "insert",
+"want": "# A\n## B\n<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n<!-- /toc -->|"
+},
+{
+"note": "# A|\n## B",
+"run": "insert",
+"want": "# A\n<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n<!-- /toc -->|\n## B"
+},
+{
+"note": "# A\nab|cd\n## B",
+"run": "insert",
+"want": "# A\nab\n<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n<!-- /toc -->|\ncd\n## B"
+},
+{
+"note": "# T\n## A\n#### D\n### B|",
+"run": "insert",
+"want": "# T\n## A\n#### D\n### B\n<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n<!-- /toc -->|",
+"settings": {
+"from": "2",
+"to": "3"
+}
+},
+{
+"note": "# A\n## B\n## C\n# D\n|",
+"run": "insert",
+"want": "# A\n## B\n## C\n# D\n<!-- toc -->\n1. [[#A]]\n\t1. [[#B]]\n\t2. [[#C]]\n2. [[#D]]\n<!-- /toc -->|",
+"settings": {
+"style": "Numbers"
+}
+},
+{
+"note": "# A\n|",
+"run": "insert",
+"want": "# A\n<!-- toc -->\n**Contents**\n\n- [[#A]]\n<!-- /toc -->|",
+"settings": {
+"title": "Contents"
+}
+},
+{
+"note": "<!-- toc -->\nold\n<!-- /toc -->\n# A\n## B",
+"run": "update",
+"want": "<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n<!-- /toc -->\n# A\n## B|"
+},
+{
+"note": "<!-- toc -->\n- [[#A]]\n<!-- /toc -->\n# A|",
+"run": "update",
+"want": "<!-- toc -->\n- [[#A]]\n<!-- /toc -->\n# A|"
+},
+{
+"note": "<!-- toc -->\n<!-- /toc -->\n# A|",
+"run": "update",
+"want": "<!-- toc -->\n- [[#A]]\n<!-- /toc -->\n# A|"
+},
+{
+"note": "<!-- toc -->\nold\n<!-- /toc -->\n# A|",
+"run": "update",
+"want": "<!-- toc -->\n- [[#A]]\n<!-- /toc -->\n# A|"
+},
+{
+"note": "<!-- toc -->\nold\n<!-- /toc -->\n# A\nbody|",
+"run": "update",
+"want": "<!-- toc -->\n- [[#A]]\n<!-- /toc -->\n# A\nbody|"
+},
+{
+"note": "# **Bold** and `code`\n# See [[Note]]\n# [text](url) x\n# ab\n# snake_case _em_\n# C# language\n# Q & A?\n|",
+"run": "insert",
+"want": "# **Bold** and `code`\n# See [[Note]]\n# [text](url) x\n# ab\n# snake_case _em_\n# C# language\n# Q & A?\n<!-- toc -->\n- [[#Bold and code]]\n- [[#See Note]]\n- [[#text x]]\n- [[#ab]]\n- [[#snake_case em]]\n- [[#C language]]\n- [[#Q & A?]]\n<!-- /toc -->|"
+},
+{
+"note": "# A\n```\n# x\n```\n---\n|",
+"run": "insert",
+"want": "# A\n```\n# x\n```\n---\n<!-- toc -->\n- [[#A]]\n<!-- /toc -->|"
+},
+{
+"note": "---\n# comment\n---\n# A\n|",
+"run": "insert",
+"want": "---\n# comment\n---\n# A\n<!-- toc -->\n- [[#A]]\n<!-- /toc -->|"
+},
+{
+"note": "no markers\n# A|",
+"run": "update",
+"want": "no markers\n# A|"
+},
+{
+"note": "no headings|",
+"run": "insert",
+"want": "no headings|"
+},
+{
+"note": "",
+"run": "insert",
+"want": "|"
+},
+{
+"note": "",
+"run": "update",
+"want": "|"
+},
+{
+"note": "<!-- TOC -->\nold\n<!-- /TOC -->\n# A|",
+"run": "update",
+"want": "<!-- TOC -->\n- [[#A]]\n<!-- /TOC -->\n# A|"
+},
+{
+"note": "<!-- toc -->\nold\n# A\n|",
+"run": "insert",
+"want": "<!-- toc -->\nold\n# A\n<!-- toc -->\n- [[#A]]\n<!-- /toc -->|"
+},
+{
+"note": "# A\n# A\n|",
+"run": "insert",
+"want": "# A\n# A\n<!-- toc -->\n- [[#A]]\n- [[#A]]\n<!-- /toc -->|"
+},
+{
+"note": "> # x\n# A\n|",
+"run": "insert",
+"want": "> # x\n# A\n<!-- toc -->\n- [[#A]]\n<!-- /toc -->|"
+},
+{
+"note": "# A\n### B\n## C\n|",
+"run": "insert",
+"want": "# A\n### B\n## C\n<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n\t- [[#C]]\n<!-- /toc -->|"
+},
+{
+"note": "# 😀 Smile\n|",
+"run": "insert",
+"want": "# 😀 Smile\n<!-- toc -->\n- [[#😀 Smile]]\n<!-- /toc -->|"
+},
+{
+"note": "# Title ##\n|",
+"run": "insert",
+"want": "# Title ##\n<!-- toc -->\n- [[#Title]]\n<!-- /toc -->|"
+},
+{
+"note": "# \n#\n# B\n|",
+"run": "insert",
+"want": "# \n#\n# B\n<!-- toc -->\n- [[#B]]\n<!-- /toc -->|"
+},
+{
+"note": "# 1. Intro\n## 1.1 More\n|",
+"run": "insert",
+"want": "# 1. Intro\n## 1.1 More\n<!-- toc -->\n- [[#1. Intro]]\n\t- [[#1.1 More]]\n<!-- /toc -->|"
+},
+{
+"note": "<!-- toc -->\nold\n<!-- /toc -->\n",
+"run": "update",
+"want": "<!-- toc -->\n<!-- /toc -->\n|",
+"settings": {
+"title": "Contents"
+}
+},
+{
+"note": "```\n|\n```\n# A",
+"run": "insert",
+"want": "```\n|\n```\n# A"
+},
+{
+"note": "---\na: |b\n---\n# A",
+"run": "insert",
+"want": "---\na: |b\n---\n# A"
+},
+{
+"note": "# A\nsome words\n# B",
+"from": 4,
+"to": 14,
+"run": "insert",
+"want": "# A\n<!-- toc -->\n- [[#A]]\n- [[#B]]\n<!-- /toc -->|\n# B"
+},
+{
+"note": "# A\n## B\n### C\n#### D|",
+"run": "insert",
+"want": "# A\n## B\n### C\n#### D\n<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n\t\t- [[#C]]\n<!-- /toc -->|"
+},
+{
+"note": "# A\n## B\n### C\n#### D|",
+"run": "insert",
+"want": "# A\n## B\n### C\n#### D\n<!-- toc -->\n- [[#A]]\n\t- [[#B]]\n\t\t- [[#C]]\n\t\t\t- [[#D]]\n<!-- /toc -->|",
+"settings": {
+"to": "6"
+}
+},
+{
+"note": "<!-- toc -->\nold\n<!-- /toc -->\n$$\n# x\n$$\n# A",
+"run": "update",
+"want": "<!-- toc -->\n- [[#A]]\n<!-- /toc -->\n$$\n# x\n$$\n# A|"
+},
+{
+"note": "a <!-- toc --> b\n# A\n|",
+"run": "insert",
+"want": "a <!-- toc --> b\n# A\n<!-- toc -->\n- [[#A]]\n<!-- /toc -->|"
+},
+{
+"note": "# A\n|\ntext",
+"run": "insert",
+"want": "# A\n<!-- toc -->\n- [[#A]]\n<!-- /toc -->|\ntext"
+},
+{
+"note": "|# A",
+"run": "insert",
+"want": "<!-- toc -->\n- [[#A]]\n<!-- /toc -->|\n# A"
+},
+{
+"note": "<!-- toc -->\n- [[#Old]]\n<!-- /toc -->\n\n# New\n\ntext|",
+"run": "update",
+"want": "<!-- toc -->\n- [[#New]]\n<!-- /toc -->\n\n# New\n\ntext|"
+},
+{
+"note": "# a|b\n",
+"from": 6,
+"to": 6,
+"run": "insert",
+"want": "# a|b\n<!-- toc -->\n- [[#ab]]\n<!-- /toc -->|"
+}
+]

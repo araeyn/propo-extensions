@@ -1,0 +1,464 @@
+[
+{
+"note": "# A\n## B\n## C\n# D",
+"run": "number",
+"want": "# 1. A\n## 1.1 B\n## 1.2 C\n# 2. D|"
+},
+{
+"note": "# 1. A\n## 1.1 B\n## 1.2 C\n# 2. D",
+"run": "remove",
+"want": "# A\n## B\n## C\n# D|"
+},
+{
+"note": "# T\n## A\n### B\n## C",
+"run": "number",
+"want": "# T\n## 1. A\n### 1.1 B\n## 2. C|",
+"settings": {
+"start": "2"
+}
+},
+{
+"note": "# A\n## B",
+"run": "number",
+"want": "# 1- A\n## 1-1 B|",
+"settings": {
+"separator": "-"
+}
+},
+{
+"note": "# A\n## B\n# C",
+"run": "number",
+"want": "# I. A\n## I.1 B\n# II. C|",
+"settings": {
+"style": "I, II, III"
+}
+},
+{
+"note": "# A\n## B\n# C",
+"run": "number",
+"want": "# A. A\n## A.1 B\n# B. C|",
+"settings": {
+"style": "A, B, C"
+}
+},
+{
+"note": "# 1. A\n## 1.1 B\n# 2. C",
+"run": "number",
+"want": "# I. A\n## I.1 B\n# II. C|",
+"settings": {
+"style": "I, II, III"
+}
+},
+{
+"note": "# I. A\n## I.1 B",
+"run": "remove",
+"want": "# A\n## B|"
+},
+{
+"note": "# A\n```\n# x\n```\n# B",
+"run": "number",
+"want": "# 1. A\n```\n# x\n```\n# 2. B|"
+},
+{
+"note": "~~~\n# x\n~~~\n# B",
+"run": "number",
+"want": "~~~\n# x\n~~~\n# 1. B|"
+},
+{
+"note": "```\n# x\n~~~\n# y\n```\n# B",
+"run": "number",
+"want": "```\n# x\n~~~\n# y\n```\n# 1. B|"
+},
+{
+"note": "---\nnumber headings: off\n---\n# A",
+"run": "number",
+"want": "---\nnumber headings: off\n---\n# A|"
+},
+{
+"note": "---\nnumber headings: off\n---\n# 1. A",
+"run": "remove",
+"want": "---\nnumber headings: off\n---\n# 1. A|"
+},
+{
+"note": "---\ntitle: x\n---\n# A",
+"run": "number",
+"want": "---\ntitle: x\n---\n# 1. A|"
+},
+{
+"note": "---\n# comment\ntitle: x\n---\n# A",
+"run": "number",
+"want": "---\n# comment\ntitle: x\n---\n# 1. A|"
+},
+{
+"note": "---\nnumber headings: on\n---\n# A",
+"run": "number",
+"want": "---\nnumber headings: on\n---\n# 1. A|"
+},
+{
+"note": "# 3. A\n## 9 B",
+"run": "number",
+"want": "# 1. A\n## 1.1 9 B|"
+},
+{
+"note": "# 1. A\n# 5. B",
+"run": "number",
+"want": "# 1. A\n# 2. B|"
+},
+{
+"note": "# 2024 Plans\n# A Tale",
+"run": "remove",
+"want": "# 2024 Plans\n# A Tale|"
+},
+{
+"note": "# 2024 Plans\n# A Tale",
+"run": "number",
+"want": "# 1. 2024 Plans\n# 2. A Tale|"
+},
+{
+"note": "# A\n### B",
+"run": "number",
+"want": "# 1. A\n### 1.1.1 B|"
+},
+{
+"note": "> # x\n# A",
+"run": "number",
+"want": "> # x\n# 1. A|"
+},
+{
+"note": "# \n# B",
+"run": "number",
+"want": "# \n# 1. B|"
+},
+{
+"note": "#tag\n# A",
+"run": "number",
+"want": "#tag\n# 1. A|"
+},
+{
+"note": "####### x\n# A",
+"run": "number",
+"want": "####### x\n# 1. A|"
+},
+{
+"note": "$$\n# x\n$$\n# A",
+"run": "number",
+"want": "$$\n# x\n$$\n# 1. A|"
+},
+{
+"note": "$$ x $$\n# A",
+"run": "number",
+"want": "$$ x $$\n# 1. A|"
+},
+{
+"note": "# A\n## |B",
+"run": "number",
+"want": "# 1. A\n## 1.1 |B"
+},
+{
+"note": "# |A",
+"run": "number",
+"want": "# 1. |A"
+},
+{
+"note": "|# A",
+"run": "number",
+"want": "|# 1. A"
+},
+{
+"note": "# A|",
+"run": "number",
+"want": "# 1. A|"
+},
+{
+"note": "# A\n## B|\n",
+"run": "number",
+"want": "# 1. A\n## 1.1 B|\n"
+},
+{
+"note": "# 😀 A|\n# B",
+"run": "number",
+"want": "# 1. 😀 A|\n# 2. B"
+},
+{
+"note": "# A\n## B\n# C",
+"from": 0,
+"to": 12,
+"run": "number",
+"want": "[# 1. A\n## 1.1 B\n# 2. C]"
+},
+{
+"note": "# A\n## B\n# C",
+"from": 7,
+"to": 8,
+"run": "number",
+"want": "# 1. A\n## 1.1 [B]\n# 2. C"
+},
+{
+"note": "",
+"run": "number",
+"want": "|"
+},
+{
+"note": "",
+"run": "remove",
+"want": "|"
+},
+{
+"note": "no headings here|",
+"run": "number",
+"want": "no headings here|"
+},
+{
+"note": "# 1. A\n## 1.1 B|",
+"run": "number",
+"want": "# 1. A\n## 1.1 B|"
+},
+{
+"note": "# A\n#### D\n## B\n### C",
+"run": "number",
+"want": "# 1. A\n#### 1.1.1.1 D\n## 1.2 B\n### 1.2.1 C|"
+},
+{
+"note": "## A\n# B\n## C",
+"run": "number",
+"want": "## 1.1 A\n# 2. B\n## 2.1 C|"
+},
+{
+"note": "# A\n\n## B\n\ntext #1 and # x\n\n## C",
+"run": "number",
+"want": "# 1. A\n\n## 1.1 B\n\ntext #1 and # x\n\n## 1.2 C|"
+},
+{
+"note": "#  A",
+"run": "number",
+"want": "#  1. A|"
+},
+{
+"note": "#\tA",
+"run": "number",
+"want": "#\t1. A|"
+},
+{
+"note": "   # A",
+"run": "number",
+"want": "   # 1. A|"
+},
+{
+"note": "    # A",
+"run": "number",
+"want": "    # A|"
+},
+{
+"note": "- # A",
+"run": "number",
+"want": "- # A|"
+},
+{
+"note": "# A #\n## B ##",
+"run": "number",
+"want": "# 1. A #\n## 1.1 B ##|"
+},
+{
+"note": "# `code` x",
+"run": "number",
+"want": "# 1. `code` x|"
+},
+{
+"note": "# 1.2 x",
+"run": "number",
+"want": "# 1. x|"
+},
+{
+"note": "# 1.2.3 x",
+"run": "remove",
+"want": "# x|"
+},
+{
+"note": "# 1.2.3. x",
+"run": "remove",
+"want": "# x|"
+},
+{
+"note": "# 1.2 x",
+"run": "remove",
+"want": "# x|",
+"settings": {
+"separator": "."
+}
+},
+{
+"note": "# a\n# b\n# c\n# d\n# e\n# f\n# g\n# h\n# i\n# j\n# k\n# l",
+"run": "number",
+"want": "# I. a\n# II. b\n# III. c\n# IV. d\n# V. e\n# VI. f\n# VII. g\n# VIII. h\n# IX. i\n# X. j\n# XI. k\n# XII. l|",
+"settings": {
+"style": "I, II, III"
+}
+},
+{
+"note": "# h1\n# h2\n# h3\n# h4\n# h5\n# h6\n# h7\n# h8\n# h9\n# h10\n# h11\n# h12\n# h13\n# h14\n# h15\n# h16\n# h17\n# h18\n# h19\n# h20\n# h21\n# h22\n# h23\n# h24\n# h25\n# h26\n# h27",
+"run": "number",
+"want": "# A. h1\n# B. h2\n# C. h3\n# D. h4\n# E. h5\n# F. h6\n# G. h7\n# H. h8\n# I. h9\n# J. h10\n# K. h11\n# L. h12\n# M. h13\n# N. h14\n# O. h15\n# P. h16\n# Q. h17\n# R. h18\n# S. h19\n# T. h20\n# U. h21\n# V. h22\n# W. h23\n# X. h24\n# Y. h25\n# Z. h26\n# AA. h27|",
+"settings": {
+"style": "A, B, C"
+}
+},
+{
+"note": "# A\n## B",
+"run": "number",
+"want": "# 1. A\n## 1.1 B|",
+"settings": {
+"separator": ""
+}
+},
+{
+"note": "# A\n## B",
+"run": "number",
+"want": "# 1| A\n## 1|1 B|",
+"settings": {
+"separator": "|"
+}
+},
+{
+"note": "# A\n## B",
+"run": "remove",
+"want": "# A\n## B|"
+},
+{
+"note": "# A\n## B",
+"run": "number",
+"want": "# 1.- A\n## 1.-1 B|",
+"settings": {
+"separator": ".-"
+}
+},
+{
+"note": "# A\n## B\n# |C",
+"keys": [
+"x"
+],
+"want": "# 1. A\n## 1.1 B\n# 2. x|C",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "# A|\n## B",
+"keys": [
+"Enter"
+],
+"want": "# 1. A\n|\n## 1.1 B",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "# A\n# B|",
+"keys": [
+"Backspace"
+],
+"want": "# 1. A\n# 2. |",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "# A\n# 😀|",
+"keys": [
+"Backspace"
+],
+"want": "# 1. A\n# 2. |",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "# A\n# |C",
+"keys": [
+"x"
+],
+"want": "# A\n# x|C",
+"settings": {
+"auto": false
+}
+},
+{
+"note": "# 1. A\n# 2. |C",
+"keys": [
+"x"
+],
+"want": "# 1. A\n# 2. x|C",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "# A\ntext|",
+"keys": [
+"x"
+],
+"want": "# A\ntextx|",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "---\nnumber headings: off\n---\n# A|",
+"keys": [
+"x"
+],
+"want": "---\nnumber headings: off\n---\n# Ax|",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "# A\n## B|",
+"keys": [
+"Tab"
+],
+"want": "# A\n## B\t|",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "# A\n# B|",
+"keys": [
+"😀"
+],
+"want": "# 1. A\n# 2. B😀|",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "- a\n# A\n# |B",
+"keys": [
+"Enter"
+],
+"want": "- a\n# 1. A\n# 2. \n|B",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "# |",
+"keys": [
+"x"
+],
+"want": "# x|",
+"settings": {
+"auto": true
+}
+},
+{
+"note": "```\n# x|\n```\n# A",
+"keys": [
+"y"
+],
+"want": "```\n# xy|\n```\n# A",
+"settings": {
+"auto": true
+}
+}
+]

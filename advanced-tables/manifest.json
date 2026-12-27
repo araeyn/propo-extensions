@@ -1,0 +1,9 @@
+{
+	"id": "advanced-tables",
+	"name": "Advanced Tables",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Lines up the columns of tables in the note, calculates formulas under them and swaps rows and columns.",
+	"files": [],
+	"settings": []
+}

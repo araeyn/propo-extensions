@@ -1,0 +1,12 @@
+{
+	"id": "typewriter-scroll",
+	"name": "Typewriter Scroll",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Keeps the line you write at one height of the page.",
+	"files": [],
+	"settings": [
+		{ "key": "height", "title": "Height of the line from the top", "default": "40%", "options": ["20%", "30%", "40%", "50%", "60%", "70%"] },
+		{ "key": "start", "title": "Hold the line as soon as the plugin is on", "default": true }
+	]
+}

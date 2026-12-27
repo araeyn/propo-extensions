@@ -1,0 +1,13 @@
+[
+	{ "note": "|", "height": 0.4 },
+	{ "note": "|", "settings": { "height": "50%" }, "height": 0.5 },
+	{ "note": "|", "settings": { "height": "20%" }, "height": 0.2 },
+	{ "note": "|", "settings": { "height": "70%" }, "height": 0.7 },
+	{ "note": "|", "settings": { "height": "bad" }, "height": 0.4 },
+	{ "note": "|", "settings": { "height": "150%" }, "height": 1 },
+	{ "note": "|", "settings": { "start": false }, "height": null },
+	{ "note": "a|", "run": "toggle", "height": null, "want": "a|" },
+	{ "note": "a|", "run": "toggle", "settings": { "start": false }, "height": 0.4, "want": "a|" },
+	{ "note": "a|", "run": "toggle", "settings": { "start": false, "height": "60%" }, "height": 0.6, "want": "a|" },
+	{ "note": "", "run": "toggle", "height": null, "want": "|" }
+]

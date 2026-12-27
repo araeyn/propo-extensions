@@ -1,0 +1,14 @@
+{
+	"id": "table-of-contents",
+	"name": "Table of Contents",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Writes a list of links to a note's headings between two comments, and keeps it up to date.",
+	"files": [],
+	"settings": [
+		{ "key": "from", "title": "First level", "default": "1", "options": ["1", "2", "3", "4", "5", "6"] },
+		{ "key": "to", "title": "Last level", "default": "3", "options": ["1", "2", "3", "4", "5", "6"] },
+		{ "key": "style", "title": "List style", "default": "Bullets", "options": ["Bullets", "Numbers"] },
+		{ "key": "title", "title": "Title", "default": "" }
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"id": "templates",
+	"name": "Templates",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Inserts the templates you keep in one file, with dates, the title and places to fill in.",
+	"files": [{ "name": "templates.md", "title": "Templates" }],
+	"settings": [
+		{ "key": "dateFormat", "title": "Date format", "default": "YYYY-MM-DD" },
+		{ "key": "timeFormat", "title": "Time format", "default": "HH:mm" },
+		{ "key": "tab", "title": "Tab goes to the next place to fill in", "default": true }
+	]
+}

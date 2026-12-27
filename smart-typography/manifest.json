@@ -1,0 +1,17 @@
+{
+	"id": "smart-typography",
+	"name": "Smart Typography",
+	"version": "1.0.0",
+	"author": "Propo",
+	"description": "Turns straight quotes, dashes, dots and arrows into their proper characters as you type.",
+	"files": [],
+	"settings": [
+		{ "key": "quotes", "title": "Curly quotes", "default": true },
+		{ "key": "dashes", "title": "Dashes for -- and ---", "default": true },
+		{ "key": "ellipsis", "title": "Ellipsis for ...", "default": true },
+		{ "key": "arrows", "title": "Arrows for ->, <-, <-> and =>", "default": true },
+		{ "key": "guillemets", "title": "Angle quotes for << and >>", "default": false },
+		{ "key": "comparisons", "title": "Signs for <=, >= and !=", "default": true },
+		{ "key": "fractions", "title": "Fractions such as 1/2", "default": false }
+	]
+}
