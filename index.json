@@ -5,11 +5,11 @@
 			"name": "Advanced Tables",
 			"version": "1.0.0",
 			"author": "Propo",
-			"description": "Lines up the columns of tables in the note, calculates formulas under them and swaps rows and columns.",
+			"description": "Lines up columns, works out formulas, and swaps rows and columns.",
 			"api": 1,
 			"files": {
 				"main.js": "6e172c12e2d38b21bdd7fca7fd599b5b4ece116be537b83e06f69486e6df55a4",
-				"manifest.json": "f8345d506ebe9c3f0ef660aadeedc204457c9b4c436f60f45daae4a1c19f0222"
+				"manifest.json": "9968b78b5a22fea341ea0321f8c70fa7099921bd53e2cb53eedac4d8371ffd74"
 			}
 		},
 		{
@@ -54,11 +54,11 @@
 			"name": "Footnotes",
 			"version": "1.0.0",
 			"author": "Propo",
-			"description": "Writes footnotes, jumps between a footnote and its note, and keeps them in order.",
+			"description": "Writes footnotes, jumps to and from their notes, and keeps them in order.",
 			"api": 1,
 			"files": {
 				"main.js": "41ef554b136461c2d43b8ed6fa24e88b19a40a78a5396b0000a2ae39cb39bed6",
-				"manifest.json": "9c528ddc6cec6f3433938c09f268c0ce0cdbae6537fd3d6acdb163bd87ae9157"
+				"manifest.json": "9367a4c349fcccb5480f3a53ecf5e7638d7a07865e17ed0eedb4df1bd25fc1d6"
 			}
 		},
 		{
@@ -130,11 +130,11 @@
 			"name": "Smart Typography",
 			"version": "1.0.0",
 			"author": "Propo",
-			"description": "Turns straight quotes, dashes, dots and arrows into their proper characters as you type.",
+			"description": "Curls quotes and writes dashes, arrows and other signs as you type.",
 			"api": 1,
 			"files": {
 				"main.js": "9e8eae3cdaba5f5906f283c24c8fcf2066e6ecae07e10b6aaaf22fec400cd732",
-				"manifest.json": "65c1588380dcd148a7a569546eea830b4336a04c71feb963f367370c7b7cf8e5"
+				"manifest.json": "2d4133e0ccdb4bb39cecdfcc046d3a2cb090cf4170ed7916041c383505d2df8b"
 			}
 		},
 		{
@@ -142,11 +142,11 @@
 			"name": "Table of Contents",
 			"version": "1.0.0",
 			"author": "Propo",
-			"description": "Writes a list of links to a note's headings between two comments, and keeps it up to date.",
+			"description": "Writes links to a note's headings and keeps them up to date.",
 			"api": 1,
 			"files": {
 				"main.js": "8a470253245e19c2cad7df5360c0eda59bb1684f10f5036d97e78684bbb8f9b8",
-				"manifest.json": "95e92fa0d2b267f5efd9724f01668702115e21f52c9cdfa440b2b86fef4c14ad"
+				"manifest.json": "cea5f02b239655ca8b54ec4c5a9fd4316d9626094c42e7e0ed3f5f1eef90f753"
 			}
 		},
 		{
@@ -154,11 +154,11 @@
 			"name": "Templates",
 			"version": "1.0.0",
 			"author": "Propo",
-			"description": "Inserts the templates you keep in one file, with dates, the title and places to fill in.",
+			"description": "Inserts the templates you keep in one file, with dates and places to fill in.",
 			"api": 1,
 			"files": {
 				"main.js": "5e938b3ca19ff8b63c3b417bc89ab4b0365c80d494e88a467bbdc1bfa0a892d5",
-				"manifest.json": "581bb34455848427227ea061529cf555dc17a7aff0923adbf8a0083961e150fb",
+				"manifest.json": "6ceaeb397216cc1dbf0802cb86076c14ab634218ce92ae07da49dbd1ac0cb4e2",
 				"templates.md": "d8e911c86d6ff6fe74ff6b403624d26efadb7ac81a80643d3020778cd20b73e2"
 			}
 		},

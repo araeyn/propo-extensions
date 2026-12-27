@@ -3,7 +3,7 @@
 	"name": "Table of Contents",
 	"version": "1.0.0",
 	"author": "Propo",
-	"description": "Writes a list of links to a note's headings between two comments, and keeps it up to date.",
+	"description": "Writes links to a note's headings and keeps them up to date.",
 	"files": [],
 	"settings": [
 		{ "key": "from", "title": "First level", "default": "1", "options": ["1", "2", "3", "4", "5", "6"] },

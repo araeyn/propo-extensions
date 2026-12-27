@@ -3,7 +3,7 @@
 	"name": "Footnotes",
 	"version": "1.0.0",
 	"author": "Propo",
-	"description": "Writes footnotes, jumps between a footnote and its note, and keeps them in order.",
+	"description": "Writes footnotes, jumps to and from their notes, and keeps them in order.",
 	"files": [],
 	"settings": []
 }

@@ -3,7 +3,7 @@
 	"name": "Smart Typography",
 	"version": "1.0.0",
 	"author": "Propo",
-	"description": "Turns straight quotes, dashes, dots and arrows into their proper characters as you type.",
+	"description": "Curls quotes and writes dashes, arrows and other signs as you type.",
 	"files": [],
 	"settings": [
 		{ "key": "quotes", "title": "Curly quotes", "default": true },
