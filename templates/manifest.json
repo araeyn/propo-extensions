@@ -1,7 +1,7 @@
 {
 	"id": "templates",
 	"name": "Templates",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"author": "Propo",
 	"description": "Inserts the templates you keep in one file, with dates and places to fill in.",
 	"files": [{ "name": "templates.md", "title": "Templates" }],

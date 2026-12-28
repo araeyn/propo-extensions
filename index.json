@@ -152,13 +152,13 @@
 		{
 			"id": "templates",
 			"name": "Templates",
-			"version": "1.0.0",
+			"version": "1.0.1",
 			"author": "Propo",
 			"description": "Inserts the templates you keep in one file, with dates and places to fill in.",
 			"api": 1,
 			"files": {
-				"main.js": "5e938b3ca19ff8b63c3b417bc89ab4b0365c80d494e88a467bbdc1bfa0a892d5",
-				"manifest.json": "6ceaeb397216cc1dbf0802cb86076c14ab634218ce92ae07da49dbd1ac0cb4e2",
+				"main.js": "056567bd9b55a583ae51c5ee00400af946e7121e81a1c430b1fa5ed2b9ab7dee",
+				"manifest.json": "e327045a5b9e5d22f638cbe6975419e35085d21ba43f5ded5d79aabed890afe7",
 				"templates.md": "d8e911c86d6ff6fe74ff6b403624d26efadb7ac81a80643d3020778cd20b73e2"
 			}
 		},

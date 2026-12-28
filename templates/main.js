@@ -184,6 +184,9 @@ function properties(text) {
 	return { result, end: end < 0 ? text.length : end + 1 };
 }
 
+// One for every line: outside the Mac, making it takes longer than looking through a line with it.
+const TAG = /(?:^|[\s(])#([\p{L}\p{N}_/-]*[\p{L}_/-][\p{L}\p{N}_/-]*)/gu;
+
 function tagsOf(text) {
 	const { result, end } = properties(text);
 	const found = new Set();
@@ -195,7 +198,10 @@ function tagsOf(text) {
 	for (const line of text.slice(end).split("\n")) {
 		if (/^[ \t>]*(```|~~~)/.test(line)) fence = !fence;
 		if (fence) continue;
-		for (const tag of line.replace(/`[^`]*`/g, "").matchAll(/(?:^|[\s(])#([\p{L}\p{N}_/-]*[\p{L}_/-][\p{L}\p{N}_/-]*)/gu)) found.add(`#${tag[1]}`);
+		if (!line.includes("#")) continue;
+		const words = line.replace(/`[^`]*`/g, "");
+		TAG.lastIndex = 0;
+		for (let tag = TAG.exec(words); tag; tag = TAG.exec(words)) found.add(`#${tag[1]}`);
 	}
 	return [...found];
 }
