@@ -1,8 +1,8 @@
 A note theme changes the fonts, sizes and colors of the Markdown in your notes, and can color the page and the window around it. Choose one in Settings › Appearance under Note theme.
 
-Propo comes with Book, Color and Typewriter, and with themes after ones for Obsidian: Border, Catppuccin, Dracula, Gruvbox, Minimal, Nord, Obsidianite, Rosé Pine, Solarized, Things, Tokyo Night and Wasp. They use the originals' colors and sizes, except where a color was too faint to read on its page. Obsidianite and Dracula had no light side to take, so theirs is Propo's. Each file names its author.
+Propo comes with two. Default uses the system's fonts. Serif has the letters of Propo's website, in the same sizes and colors as Default.
 
-New Theme makes a CSS file with every rule in it, commented out, and opens it. Save the file and switch back to Propo to see the change. The files are in the `Themes` folder of Propo's data folder, which the Themes Folder button opens. A `.css` file you put there shows up in the list. Editing a theme that came with Propo makes your own copy of it.
+New Theme makes a CSS file with every rule in it, commented out, and opens it. Save the file and switch back to Propo to see the change. The files are in the `Themes` folder of Propo's data folder, which the Show Folder button opens. A `.css` file you put there shows up beside the others. Editing Serif makes your own copy of it.
 
 ```css
 body { font-family: Georgia, serif; font-size: 17px; }
@@ -48,4 +48,4 @@ Other selectors are ignored, so a theme made for Obsidian or a web page mostly h
 
 For dark mode, use `light-dark(light, dark)` or `@media (prefers-color-scheme: dark)`. Only colors can differ between the two. Variables work with `var(--name)`.
 
-The note's title and drawn formulas keep their own look. On Linux and Windows, code in a line is always the size of the text around it.
+The note's title takes its font from `h1` and keeps its size. Drawn formulas keep their own look. On Linux and Windows, code in a line is always the size of the text around it.
